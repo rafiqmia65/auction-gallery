@@ -39,10 +39,10 @@ const ProductsContent = () => {
     setTotalPrice(price + currentBidPrice);
   }
 
-
+const favoriteItemHandle=()=>{
+  
+}
  
-
-
   return (
     <div>
       <div className="flex flex-col gap-5 lg:flex-row">

@@ -40,7 +40,7 @@ const Favorite = ({ favorite , handleTotalPrice, price }) => {
                       </div>
                     </td>
                     <td className="p-3">
-                      <button onClick={()=> handleTotalPrice(-fav.currentBidPrice)}>
+                      <button onClick={()=> handleTotalPrice(-fav.currentBidPrice)} className="text-2xl">
                         <MdClose />
                       </button>
                     </td>
