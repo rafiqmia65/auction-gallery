@@ -1,0 +1,41 @@
+import React, { useEffect, useState } from "react";
+import Products from "./ProductTable/products";
+import Favorite from "./FavoriteItems/Favorite";
+
+const ProductsContent = () => {
+  const [products, setProducts] = useState([]);
+
+  useEffect(() => {
+    fetch("/public/products.json").then((res) =>
+      res.json().then((data) => setProducts(data))
+    );
+  }, []);
+
+  const [favorite, setFavorite]=useState([]);
+
+  const handleFavoriteBtn=(data)=>{
+
+    setFavorite([...favorite,data])
+  }
+
+  const [price, setTotalPrice]=useState(0);
+
+  const handleTotalPrice=(currentBidPrice)=>{
+    setTotalPrice(price + currentBidPrice);
+  }
+
+  return (
+    <div>
+      <div className="flex flex-col gap-5 lg:flex-row">
+        <div className="w-[70%]">
+          <Products favorite={favorite} handleTotalPrice={handleTotalPrice} handleFavoriteBtn={handleFavoriteBtn} products={products}></Products>
+        </div>
+        <div className="w-[30%]">
+          <Favorite favorite={favorite} handleTotalPrice={price}></Favorite>
+        </div>
+      </div>
+    </div>
+  );
+};
+
+export default ProductsContent;
