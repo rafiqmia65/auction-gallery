@@ -39,8 +39,13 @@ const ProductsContent = () => {
     setTotalPrice(price + currentBidPrice);
   }
 
-const favoriteItemHandle=()=>{
-  
+const favoriteItemHandle=(id)=>{
+  const remainingItem = favorite.filter((item)=>{
+    return (
+      item.id !== id
+    )
+  })
+  setFavorite(remainingItem);
 }
  
   return (
@@ -50,7 +55,7 @@ const favoriteItemHandle=()=>{
           <Products favorite={favorite} handleTotalPrice={handleTotalPrice} handleFavoriteBtn={handleFavoriteBtn} products={products}></Products>
         </div>
         <div className="w-[30%]">
-          <Favorite price={price} favorite={favorite} handleTotalPrice={handleTotalPrice}></Favorite>
+          <Favorite favoriteItemHandle={favoriteItemHandle} price={price} favorite={favorite} handleTotalPrice={handleTotalPrice}></Favorite>
         </div>
       </div>
     </div>

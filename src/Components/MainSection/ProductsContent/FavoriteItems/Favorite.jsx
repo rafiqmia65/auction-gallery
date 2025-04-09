@@ -1,7 +1,12 @@
 import { CiHeart } from "react-icons/ci";
 import { MdClose } from "react-icons/md";
 
-const Favorite = ({ favorite , handleTotalPrice, price }) => {
+const Favorite = ({
+  favorite,
+  handleTotalPrice,
+  price,
+  favoriteItemHandle,
+}) => {
   return (
     <div>
       <div className="bg-white rounded-xl">
@@ -40,7 +45,13 @@ const Favorite = ({ favorite , handleTotalPrice, price }) => {
                       </div>
                     </td>
                     <td className="p-3">
-                      <button onClick={()=> handleTotalPrice(-fav.currentBidPrice)} className="text-2xl">
+                      <button
+                        onClick={() => {
+                          handleTotalPrice(-fav.currentBidPrice);
+                          favoriteItemHandle(fav.id);
+                        }}
+                        className="text-2xl"
+                      >
                         <MdClose />
                       </button>
                     </td>
