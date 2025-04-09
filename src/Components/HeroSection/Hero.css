@@ -1,5 +1,5 @@
 .heroSection {
-  background: url(assets/heroBG.png);
+  background: url(/public/assets/heroBG.png);
   background-position: center;
   background-repeat: no-repeat;
   background-size: cover;
