@@ -32,11 +32,16 @@ const ProductsContent = () => {
 
   }
 
+
   const [price, setTotalPrice]=useState(0);
 
   const handleTotalPrice=(currentBidPrice)=>{
     setTotalPrice(price + currentBidPrice);
   }
+
+
+ 
+
 
   return (
     <div>
@@ -45,7 +50,7 @@ const ProductsContent = () => {
           <Products favorite={favorite} handleTotalPrice={handleTotalPrice} handleFavoriteBtn={handleFavoriteBtn} products={products}></Products>
         </div>
         <div className="w-[30%]">
-          <Favorite favorite={favorite} handleTotalPrice={price}></Favorite>
+          <Favorite price={price} favorite={favorite} handleTotalPrice={handleTotalPrice}></Favorite>
         </div>
       </div>
     </div>
