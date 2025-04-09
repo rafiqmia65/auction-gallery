@@ -1,6 +1,7 @@
 import React, { useEffect, useState } from "react";
 import Products from "./ProductTable/products";
 import Favorite from "./FavoriteItems/Favorite";
+import { toast, Bounce } from "react-toastify";
 
 const ProductsContent = () => {
   const [products, setProducts] = useState([]);
@@ -16,6 +17,19 @@ const ProductsContent = () => {
   const handleFavoriteBtn=(data)=>{
 
     setFavorite([...favorite,data])
+
+    toast.success(`${data.title} has been added to favorite`, {
+      position: "top-right",
+      autoClose: 3000,
+      hideProgressBar: false,
+      closeOnClick: false,
+      pauseOnHover: true,
+      draggable: true,
+      progress: undefined,
+      theme: "light",
+      transition: Bounce,
+      });
+
   }
 
   const [price, setTotalPrice]=useState(0);
