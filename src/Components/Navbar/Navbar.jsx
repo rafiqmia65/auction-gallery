@@ -8,7 +8,7 @@ const Navbar = () => {
           <div className="navbar-start">
             <a href="#">
               <img
-                src="/public/assets/AuctionGallery.png"
+                src="assets/AuctionGallery.png"
                 alt="ActionGallery"
                 className="w-[150px]"
               />
@@ -29,8 +29,14 @@ const Navbar = () => {
                   className="btn btn-ghost btn-circle"
                 >
                   <div className="indicator">
-                    <img className="" src="/public/assets/fi-rr-bell.png" alt="fi-rr-bell" />
-                    <span className="badge badge-sm indicator-item bg-[#0E2954] text-white rounded-full">9</span>
+                    <img
+                      className=""
+                      src="assets/fi-rr-bell.png"
+                      alt="fi-rr-bell"
+                    />
+                    <span className="badge badge-sm indicator-item bg-[#0E2954] text-white rounded-full">
+                      9
+                    </span>
                   </div>
                 </div>
               </div>
@@ -40,11 +46,8 @@ const Navbar = () => {
                   role="button"
                   className="btn btn-ghost btn-circle avatar"
                 >
-                  <div className="w-10 rounded-full" >
-                    <img
-                      alt="Ellipse"
-                      src="/public/assets/Ellipse.png"
-                    />
+                  <div className="w-10 rounded-full">
+                    <img alt="Ellipse" src="assets/Ellipse.png" />
                   </div>
                 </div>
               </div>

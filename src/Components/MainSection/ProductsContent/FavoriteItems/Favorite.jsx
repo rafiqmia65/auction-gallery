@@ -24,7 +24,7 @@ const Favorite = ({
           </div>
         ) : (
           <table>
-            <tbody >
+            <tbody>
               {favorite.map((fav) => {
                 return (
                   <tr key={fav.id} className="border-b-2 border-[#0E2954]">

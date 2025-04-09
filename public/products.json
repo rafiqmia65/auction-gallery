@@ -1,66 +1,65 @@
 [
-    {
-      "id": 1,
-      "title": "Vintage Leica M3 Camera",
-      "description": "The Leica M3 is a legendary 35mm film rangefinder camera from the 1950s, renowned for its mechanical precision, bright viewfinder, and iconic German design.",
-      "currentBidPrice": 2850,
-      "timeLeft": "1 Days 10 hours left",
-      "bidsCount": 21,
-      "image": "https://i.ibb.co.com/vfWfx3J/Bid1-min.png"
-    },
-    {
-      "id": 2,
-      "title": "1965 Gibson SG Standard Electric Guitar",
-      "description": "This classic 1965 Gibson SG features a slim mahogany body and dual humbuckers, offering powerful tone and vintage style that defined generations of rock music.",
-      "currentBidPrice": 3000,
-      "timeLeft": "2 Days 2 hours left",
-      "bidsCount": 18,
-      "image": "https://i.ibb.co.com/1Y23hDNT/Bid2-min.png"
-    },
-    {
-      "id": 3,
-      "title": "Original Apple Macintosh 128K (1984)",
-      "description": "The first Macintosh personal computer, released in 1984, featuring a graphical user interface and compact design. A piece of tech history and innovation.",
-      "currentBidPrice": 2100,
-      "timeLeft": "4 Days 10 hours left",
-      "bidsCount": 30,
-      "image": "https://i.ibb.co.com/Y7BTmB1g/Bid3-min.png"
-    },
-    {
-      "id": 4,
-      "title": "Rolex Submariner 16610",
-      "description": "A highly sought-after dive watch known for its timeless design, stainless steel body, and water resistance. A true symbol of luxury and precision.",
-      "currentBidPrice": 1500,
-      "timeLeft": "3 Days left",
-      "bidsCount": 25,
-      "image": "https://i.ibb.co.com/GfZ0Y7Q1/Bid4-min.png"
-    },
-    {
-      "id": 5,
-      "title": "First Edition 'The Great Gatsby' by F. Scott Fitzgerald",
-      "description": "An extremely rare first edition of Fitzgerald’s 1925 classic. A literary masterpiece and a collector’s dream, preserved in excellent condition.",
-      "currentBidPrice": 2990,
-      "timeLeft": "2 Days left",
-      "bidsCount": 12,
-      "image": "https://i.ibb.co.com/60YpZnyr/Bid6-min.png"
-    },
-    {
-      "id": 6,
-      "title": "Mid-Century Modern Eames Lounge Chair",
-      "description": "An original Eames Lounge Chair and ottoman set, blending comfort and timeless mid-century design. A prized piece for furniture lovers and collectors.",
-      "currentBidPrice": 3590,
-      "timeLeft": "3 Days 5 hours left",
-      "bidsCount": 14,
-      "image": "https://i.ibb.co.com/B5z9nPF9/Bid5-min.png"
-    },
-    {
-      "id": 7,
-      "title": "Banksy Original Screen Print",
-      "description": "A rare and authentic screen print by the anonymous street artist Banksy. This piece reflects his signature satirical style and cultural commentary.",
-      "currentBidPrice": 2390,
-      "timeLeft": "1 Days left",
-      "bidsCount": 19,
-      "image": "https://i.ibb.co.com/GfZq1pdX/Bid7-min.png"
-    }
-  ]
-  
+  {
+    "id": 1,
+    "title": "Vintage Leica M3 Camera",
+    "description": "The Leica M3 is a legendary 35mm film rangefinder camera from the 1950s, renowned for its mechanical precision, bright viewfinder, and iconic German design.",
+    "currentBidPrice": 2850,
+    "timeLeft": "1 Days 10 hours left",
+    "bidsCount": 21,
+    "image": "https://i.ibb.co.com/vfWfx3J/Bid1-min.png"
+  },
+  {
+    "id": 2,
+    "title": "1965 Gibson SG Standard Electric Guitar",
+    "description": "This classic 1965 Gibson SG features a slim mahogany body and dual humbuckers, offering powerful tone and vintage style that defined generations of rock music.",
+    "currentBidPrice": 3000,
+    "timeLeft": "2 Days 2 hours left",
+    "bidsCount": 18,
+    "image": "https://i.ibb.co.com/1Y23hDNT/Bid2-min.png"
+  },
+  {
+    "id": 3,
+    "title": "Original Apple Macintosh 128K (1984)",
+    "description": "The first Macintosh personal computer, released in 1984, featuring a graphical user interface and compact design. A piece of tech history and innovation.",
+    "currentBidPrice": 2100,
+    "timeLeft": "4 Days 10 hours left",
+    "bidsCount": 30,
+    "image": "https://i.ibb.co.com/Y7BTmB1g/Bid3-min.png"
+  },
+  {
+    "id": 4,
+    "title": "Rolex Submariner 16610",
+    "description": "A highly sought-after dive watch known for its timeless design, stainless steel body, and water resistance. A true symbol of luxury and precision.",
+    "currentBidPrice": 1500,
+    "timeLeft": "3 Days left",
+    "bidsCount": 25,
+    "image": "https://i.ibb.co.com/GfZ0Y7Q1/Bid4-min.png"
+  },
+  {
+    "id": 5,
+    "title": "First Edition 'The Great Gatsby' by F. Scott Fitzgerald",
+    "description": "An extremely rare first edition of Fitzgerald’s 1925 classic. A literary masterpiece and a collector’s dream, preserved in excellent condition.",
+    "currentBidPrice": 2990,
+    "timeLeft": "2 Days left",
+    "bidsCount": 12,
+    "image": "https://i.ibb.co.com/60YpZnyr/Bid6-min.png"
+  },
+  {
+    "id": 6,
+    "title": "Mid-Century Modern Eames Lounge Chair",
+    "description": "An original Eames Lounge Chair and ottoman set, blending comfort and timeless mid-century design. A prized piece for furniture lovers and collectors.",
+    "currentBidPrice": 3590,
+    "timeLeft": "3 Days 5 hours left",
+    "bidsCount": 14,
+    "image": "https://i.ibb.co.com/B5z9nPF9/Bid5-min.png"
+  },
+  {
+    "id": 7,
+    "title": "Banksy Original Screen Print",
+    "description": "A rare and authentic screen print by the anonymous street artist Banksy. This piece reflects his signature satirical style and cultural commentary.",
+    "currentBidPrice": 2390,
+    "timeLeft": "1 Days left",
+    "bidsCount": 19,
+    "image": "https://i.ibb.co.com/GfZq1pdX/Bid7-min.png"
+  }
+]

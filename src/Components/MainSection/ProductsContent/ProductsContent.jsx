@@ -1,5 +1,5 @@
 import React, { useEffect, useState } from "react";
-import Products from "./ProductTable/products";
+import Products from "./ProductTable/Products";
 import Favorite from "./FavoriteItems/Favorite";
 import { toast, Bounce } from "react-toastify";
 
@@ -7,16 +7,15 @@ const ProductsContent = () => {
   const [products, setProducts] = useState([]);
 
   useEffect(() => {
-    fetch("/public/products.json").then((res) =>
+    fetch("products.json").then((res) =>
       res.json().then((data) => setProducts(data))
     );
   }, []);
 
-  const [favorite, setFavorite]=useState([]);
+  const [favorite, setFavorite] = useState([]);
 
-  const handleFavoriteBtn=(data)=>{
-
-    setFavorite([...favorite,data])
+  const handleFavoriteBtn = (data) => {
+    setFavorite([...favorite, data]);
 
     toast.success(`${data.title} has been added to favorite`, {
       position: "top-right",
@@ -28,34 +27,40 @@ const ProductsContent = () => {
       progress: undefined,
       theme: "light",
       transition: Bounce,
-      });
+    });
+  };
 
-  }
+  const [price, setTotalPrice] = useState(0);
 
-
-  const [price, setTotalPrice]=useState(0);
-
-  const handleTotalPrice=(currentBidPrice)=>{
+  const handleTotalPrice = (currentBidPrice) => {
     setTotalPrice(price + currentBidPrice);
-  }
+  };
 
-const favoriteItemHandle=(id)=>{
-  const remainingItem = favorite.filter((item)=>{
-    return (
-      item.id !== id
-    )
-  })
-  setFavorite(remainingItem);
-}
- 
+  const favoriteItemHandle = (id) => {
+    const remainingItem = favorite.filter((item) => {
+      return item.id !== id;
+    });
+    setFavorite(remainingItem);
+  };
+
   return (
     <div>
       <div className="flex flex-col gap-5 lg:flex-row">
         <div className="w-[70%]">
-          <Products favorite={favorite} handleTotalPrice={handleTotalPrice} handleFavoriteBtn={handleFavoriteBtn} products={products}></Products>
+          <Products
+            favorite={favorite}
+            handleTotalPrice={handleTotalPrice}
+            handleFavoriteBtn={handleFavoriteBtn}
+            products={products}
+          ></Products>
         </div>
         <div className="w-[30%]">
-          <Favorite favoriteItemHandle={favoriteItemHandle} price={price} favorite={favorite} handleTotalPrice={handleTotalPrice}></Favorite>
+          <Favorite
+            favoriteItemHandle={favoriteItemHandle}
+            price={price}
+            favorite={favorite}
+            handleTotalPrice={handleTotalPrice}
+          ></Favorite>
         </div>
       </div>
     </div>

@@ -1,8 +1,7 @@
-.heroSection{
-    background: url(/public/assets/heroBG.png);
-    /* background-attachment: fixed; */
-    background-position: center;
-    background-repeat: no-repeat;
-    background-size: cover;
-    padding: 200px 0;
+.heroSection {
+  background: url(assets/heroBG.png);
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  padding: 200px 0;
 }
