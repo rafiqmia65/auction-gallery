@@ -36,17 +36,29 @@ const ProductsContent = () => {
     setTotalPrice(price + currentBidPrice);
   };
 
-  const favoriteItemHandle = (id) => {
+  const favoriteItemHandle = (id, title) => {
     const remainingItem = favorite.filter((item) => {
       return item.id !== id;
     });
     setFavorite(remainingItem);
+
+    toast.warn(`${title} has been remove to favorite`, {
+      position: "top-right",
+      autoClose: 3000,
+      hideProgressBar: false,
+      closeOnClick: false,
+      pauseOnHover: true,
+      draggable: true,
+      progress: undefined,
+      theme: "light",
+      transition: Bounce,
+    });
   };
 
   return (
     <div>
       <div className="flex flex-col gap-5 lg:flex-row">
-        <div className="w-[70%]">
+        <div className="lg:w-[70%]">
           <Products
             favorite={favorite}
             handleTotalPrice={handleTotalPrice}
@@ -54,7 +66,7 @@ const ProductsContent = () => {
             products={products}
           ></Products>
         </div>
-        <div className="w-[30%]">
+        <div className="lg:w-[30%]">
           <Favorite
             favoriteItemHandle={favoriteItemHandle}
             price={price}

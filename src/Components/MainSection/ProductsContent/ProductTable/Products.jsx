@@ -31,7 +31,7 @@ const Products = ({
                     src={product.image}
                     alt="product"
                   />
-                  <p>{product.title} </p>
+                  <p className="hidden lg:block">{product.title} </p>
                 </td>
                 <td className="p-3 text-center">
                   $ <span>{product.currentBidPrice}</span>

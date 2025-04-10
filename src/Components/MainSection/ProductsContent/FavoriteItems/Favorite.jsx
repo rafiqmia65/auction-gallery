@@ -48,9 +48,9 @@ const Favorite = ({
                       <button
                         onClick={() => {
                           handleTotalPrice(-fav.currentBidPrice);
-                          favoriteItemHandle(fav.id);
+                          favoriteItemHandle(fav.id , fav.title);
                         }}
-                        className="text-2xl"
+                        className="text-2xl cursor-pointer"
                       >
                         <MdClose />
                       </button>

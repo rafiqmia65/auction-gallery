@@ -4,7 +4,7 @@ import "./Hero.css";
 const Hero = () => {
   return (
     <div className="heroSection">
-      <div className="container mx-auto">
+      <div className="container mx-auto px-5">
         <h1 className="text-5xl font-semibold text-white max-w-[650px]">
           Bid on Unique Items from Around the World
         </h1>
@@ -12,7 +12,7 @@ const Hero = () => {
           Discover rare collectibles, luxury goods, and vintage treasures in our
           curated auctions
         </p>
-        <button className="mt-5 py-2 px-5 rounded-full text-xl font-medium cursor-pointer hover:bg-transparent hover:text-white border-2 border-white bg-white">
+        <button className="mt-5 py-2 px-10 rounded-full text-xl font-medium cursor-pointer hover:bg-transparent hover:text-white border-2 border-white bg-white">
           Explore Auctions
         </button>
       </div>
