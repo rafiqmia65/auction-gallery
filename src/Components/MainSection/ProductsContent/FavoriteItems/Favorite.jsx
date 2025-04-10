@@ -38,7 +38,7 @@ const Favorite = ({
                         <p>{fav.title}</p>
                         <div className="flex gap-3">
                           <p>
-                            <span>{fav.currentBidPrice}</span>
+                            <span>$ {fav.currentBidPrice}</span>
                           </p>
                           <p>Bids: {fav.bidsCount}</p>
                         </div>
